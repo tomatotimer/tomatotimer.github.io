@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f4ee">
+    <meta name="description" content="Browse saved jobs, locations, application statuses, and notes.">
+    <title>Job tracker · Tomatotimer</title>
+    <link rel="stylesheet" href="../fonts.css">
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap header-content">
+        <a class="brand" href="./index.html" aria-current="page">
+          <span class="brand-mark" aria-hidden="true"><span class="case-icon"></span></span>
+          <span>Job tracker</span>
+        </a>
+        <a class="timer-link" href="../index.html"><span aria-hidden="true">↖</span> Tomatotimer</a>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <div class="page-heading">
+        <h1>Applications</h1>
+      </div>
+
+      <div class="summary" role="group" aria-label="Filter by application status">
+        <button class="metric" type="button" data-filter="all" aria-pressed="true">
+          <span class="metric-label"><span class="metric-dot dot-all"></span> All jobs</span>
+          <strong>0</strong>
+        </button>
+        <button class="metric" type="button" data-filter="Applied" aria-pressed="false">
+          <span class="metric-label"><span class="metric-dot dot-applied"></span> Applied</span>
+          <strong>0</strong>
+        </button>
+        <button class="metric" type="button" data-filter="Interviewing" aria-pressed="false">
+          <span class="metric-label"><span class="metric-dot dot-interviewing"></span> Interviewing</span>
+          <strong>0</strong>
+        </button>
+        <button class="metric" type="button" data-filter="Offer" aria-pressed="false">
+          <span class="metric-label"><span class="metric-dot dot-offer"></span> Offers</span>
+          <strong>0</strong>
+        </button>
+      </div>
+
+      <noscript><p class="notice">Enable JavaScript to load jobs from jobs.json.</p></noscript>
+
+      <section class="panel tracker" aria-labelledby="tracker-title">
+        <div class="panel-heading">
+          <div class="tracker-heading">
+            <h2 id="tracker-title">Job list</h2>
+            <p id="result-count" class="result-count" aria-live="polite">Loading jobs…</p>
+          </div>
+          <div class="toolbar" role="search" aria-label="Search and filter jobs">
+            <label class="search">
+              <span class="sr-only">Search jobs</span>
+              <span class="search-icon" aria-hidden="true"></span>
+              <input id="search" type="search" placeholder="Search jobs">
+            </label>
+            <label class="filter select">
+              <span class="sr-only">Filter by status</span>
+              <select id="filter">
+                <option value="all">All statuses</option>
+                <option>Saved</option>
+                <option>Applied</option>
+                <option>Interviewing</option>
+                <option>Offer</option>
+                <option>Accepted</option>
+                <option>Rejected</option>
+                <option>Withdrawn</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="table-scroll" role="region" aria-label="Tracked jobs table" tabindex="0">
+          <table id="job-table">
+            <colgroup>
+              <col class="company-column">
+              <col class="title-column">
+              <col class="location-column">
+              <col class="link-column">
+              <col class="status-column">
+              <col class="notes-column">
+            </colgroup>
+            <thead>
+              <tr>
+                <th scope="col">Company name</th>
+                <th scope="col">Job title</th>
+                <th scope="col">Location</th>
+                <th scope="col">Job link</th>
+                <th scope="col">Current status</th>
+                <th scope="col">Notes</th>
+              </tr>
+            </thead>
+            <tbody id="job-rows"></tbody>
+          </table>
+        </div>
+
+        <div class="empty" id="empty-state" hidden>
+          <h3 id="empty-title">No jobs yet</h3>
+          <p id="empty-description"></p>
+          <button id="clear-filters" class="button" type="button" hidden>Clear filters</button>
+        </div>
+
+        <div class="notice local-source" id="local-source" hidden>
+          <p>Select <strong>jobs.json</strong> to load the table when opening this page directly from disk.</p>
+          <button id="choose-json" class="button" type="button">Open jobs.json</button>
+          <input id="local-json" type="file" accept=".json,application/json" hidden>
+        </div>
+        <p id="data-error" class="notice" role="alert" hidden></p>
+      </section>
+
+      <footer class="page-footer">Data source <a href="./jobs.json">jobs.json</a></footer>
+    </main>
+  </body>
+</html>
