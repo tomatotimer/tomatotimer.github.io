@@ -1,11 +1,211 @@
 [
   {
-    "company": "Tata Consultancy Services",
-    "title": "Sr. Solution Architect Data & Analytics, BFSI",
+    "company": "Myticas Consulting",
+    "title": "Senior Data Engineer Azure Data Factory Developer (35968)",
     "location": "Toronto, ON, Canada",
-    "link": "https://ca.linkedin.com/jobs/view/sr-solution-architect-data-analytics-bfsi-at-tata-consultancy-services-4504909517",
+    "link": "https://ca.linkedin.com/jobs/view/senior-data-engineer-azure-data-factory-developer-35968-at-myticas-consulting-4505229155",
     "status": "Saved",
-    "notes": "Posted December 23, 2026. 10+ years. Lead client workshops and design Snowflake and Databricks solutions for banking and insurance clients."
+    "notes": "Posted December 24, 2026. One posting covers two roles. Build data processing workflows with Databricks and Spark or develop integration pipelines with Azure Data Factory."
+  },
+  {
+    "company": "Myticas Consulting",
+    "title": "Data Architect, Enterprise Data Program (36382)",
+    "location": "Toronto, ON, Canada",
+    "link": "https://ca.linkedin.com/jobs/view/data-architect-enterprise-data-program-36382-at-myticas-consulting-4505216666",
+    "status": "Saved",
+    "notes": "Posted December 24, 2026. Contract. Design enterprise data models, lineage and quality controls. Work on ETL pipelines and SQL integrations. Azure experience preferred."
+  },
+  {
+    "company": "Ontario Securities Commission",
+    "title": "Senior Enterprise Data and AI Architect",
+    "location": "Toronto, ON, Canada",
+    "link": "https://osc.wd3.myworkdayjobs.com/OSCCareers/job/CA-ON-Toronto/Senior-Enterprise-Data-and-AI-Architect_JR101038",
+    "status": "Saved",
+    "notes": "Posted December 24, 2026. 15+ years. Define enterprise data architecture and standards for analytics and AI. Hands-on experience with Databricks, Azure and Power BI required."
+  },
+  {
+    "company": "Iris Software Inc.",
+    "title": "Data Architect – Treasury",
+    "location": "Toronto, ON, Canada",
+    "link": "https://ca.linkedin.com/jobs/view/data-architect-%E2%80%93-treasury-at-iris-software-inc-4504989797",
+    "status": "Saved",
+    "notes": "Posted December 24, 2026. Design data integrations and AWS architecture for a treasury client. Work with engineering, security and business teams on cloud and hybrid systems."
+  },
+  {
+    "company": "Myticas Consulting",
+    "title": "Technical Consultant II (35731)",
+    "location": "Toronto, ON, Canada",
+    "link": "https://ca.linkedin.com/jobs/view/technical-consultant-ii-35731-at-myticas-consulting-4505221388",
+    "status": "Saved",
+    "notes": "Posted December 24, 2026. Implement banking software integrations using REST APIs, data mappings, file transformations and SQL. Investigate data quality issues."
+  },
+  {
+    "company": "Myticas Consulting",
+    "title": "Project Lead, Enterprise Data Program (36381)",
+    "location": "Toronto, ON, Canada",
+    "link": "https://ca.linkedin.com/jobs/view/project-lead-enterprise-data-program-36381-at-myticas-consulting-4505212769",
+    "status": "Saved",
+    "notes": "Posted December 24, 2026. Lead an enterprise data program covering architecture, integration, warehousing and analytics. Azure, Fabric, Power BI or SQL Server experience is useful."
+  },
+  {
+    "company": "Moneris",
+    "title": "Manager, Data Analytics & Strategy - Product & Partnership",
+    "location": "Toronto, ON, Canada",
+    "link": "https://moneris.wd3.myworkdayjobs.com/Moneris/job/Toronto/Manager--Data-Analytics---Strategy---Product---Partnership_JR106167",
+    "status": "Saved",
+    "notes": "Posted December 24, 2026. 5+ years in analytics and 2–3 years leading teams. Automate reporting and combine product data using SQL Server, Snowflake, dbt and Power BI."
+  },
+  {
+    "company": "Loblaw",
+    "title": "Senior Data Engineer",
+    "location": "Toronto, ON, Canada",
+    "link": "https://careers.loblaw.ca/en/senior-data-engineer/job/R2000738040",
+    "status": "Saved",
+    "notes": "Posted December 23, 2026. 5+ years. Design and run cloud data pipelines for retail advertising with Python, Scala, Dataproc, dbt and Airflow on Google Cloud."
+  },
+  {
+    "company": "Cognizant",
+    "title": "Data Engineer",
+    "location": "Toronto, ON, Canada",
+    "link": "https://careers.cognizant.com/us-en/jobs/00071494811/data-engineer/",
+    "status": "Saved",
+    "notes": "Posted December 23, 2026. Hybrid, three days on-site. Integrate enterprise and mainframe data using Informatica PowerCenter, IDMC and PowerExchange for change data capture."
+  },
+  {
+    "company": "Wipro",
+    "title": "Data Engineer",
+    "location": "Toronto, ON, Canada",
+    "link": "https://careers.wipro.com/job/Toronto-Data-Engineer-CAN-M5X-1E3/229678-en_US/",
+    "status": "Saved",
+    "notes": "Posted December 23, 2026. 3–5 years. Databricks data engineering experience required. CAD $57,000–$90,000."
+  },
+  {
+    "company": "University Health Network",
+    "title": "Data Engineer (Application Developer) - Digital Health Platform",
+    "location": "Toronto, ON, Canada",
+    "link": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000168768169-data-engineer-application-developer-digital-health-platform",
+    "status": "Saved",
+    "notes": "Posted December 23, 2026. 2+ years. Extract and validate healthcare research datasets using Python, SQL and MongoDB at Toronto General Hospital. The application page lists January 2027 in its metadata and January 2026 in the description. Confirm the deadline with UHN."
+  },
+  {
+    "company": "Sigmoid",
+    "title": "DataOps Architect",
+    "location": "Toronto, ON, Canada",
+    "link": "https://ca.linkedin.com/jobs/view/dataops-architect-at-sigmoid-4504662364",
+    "status": "Saved",
+    "notes": "Posted December 23, 2026. 12+ years, including 5+ managing teams and data platforms. Lead client workshops and oversee Azure Databricks pipelines and Power BI reporting."
+  },
+  {
+    "company": "BDO Canada",
+    "title": "Business Analyst, Data & Analytics (New Grad) - May 2027",
+    "location": "Toronto, ON, Canada",
+    "link": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Business-Analyst--Data---Analytics--New-Grad----May-2027_JR7560",
+    "status": "Saved",
+    "notes": "Posted December 23, 2026. Client-facing role starting May 2027. Build real-time ingestion and transformation workflows using Azure Databricks, Data Factory, Data Lake and Python."
+  },
+  {
+    "company": "Deloitte",
+    "title": "Senior Consultant, Databricks/Data Engineer - Operate (Future Opportunity)",
+    "location": "Toronto, ON, Canada",
+    "link": "https://careers.deloitte.ca/job/Toronto,-ON-Senior-Consultant,-DatabricksData-Engineer-Operate-(Future-Opportunity)-ON-M5H-0A9/136538-en_US/",
+    "status": "Saved",
+    "notes": "Posted December 23, 2026. Future opportunity for a one-year contract. Build and optimize pipelines with Databricks, PySpark, Python and SQL for financial services clients. Reference 136538."
+  },
+  {
+    "company": "Deloitte",
+    "title": "Senior Consultant, Informatica IDMC/MDM Specialist - Operate (Future Opportunity)",
+    "location": "Toronto, ON, Canada",
+    "link": "https://careers.deloitte.ca/job/Toronto,-ON-Senior-Consultant,-Informatica-IDMCMDM-Specialist-Operate-(Future-Opportunity)-ON-M5H-0A9/136542-en_US/",
+    "status": "Saved",
+    "notes": "Posted December 23, 2026. Future opportunity for a one-year contract. Build Informatica cloud integrations, data transformations and master data management solutions. Reference 136542."
+  },
+  {
+    "company": "Centraprise",
+    "title": "Data Engineer",
+    "location": "Toronto, ON, Canada",
+    "link": "https://torontoon.ca/jobs/data-engineer-13570376",
+    "status": "Saved",
+    "notes": "Posted December 22, 2026. Contract, four days on-site. Build and tune batch and streaming pipelines on Cloudera with Python, PySpark and SQL. Airflow or Oozie experience is useful."
+  },
+  {
+    "company": "Pacer Group",
+    "title": "Senior AWS Data Engineer",
+    "location": "Toronto, ON, Canada",
+    "link": "https://ca.linkedin.com/jobs/view/senior-aws-data-engineer-at-pacer-group-4503197560",
+    "status": "Saved",
+    "notes": "Posted December 22, 2026. Hybrid, two days on-site. Build PySpark pipelines on AWS with EMR, Glue, Airflow and Iceberg or Hudi. CAD $60–$65 per hour."
+  },
+  {
+    "company": "Pacer Group",
+    "title": "Azure Data Engineer",
+    "location": "Toronto, ON, Canada",
+    "link": "https://ca.linkedin.com/jobs/view/azure-data-engineer-at-pacer-group-4503506285",
+    "status": "Saved",
+    "notes": "Posted December 22, 2026. Hybrid, three days on-site. 7+ years, including 5+ on Azure. Develop pipelines using Databricks, PySpark, Data Factory, Azure Data Lake Storage and SQL."
+  },
+  {
+    "company": "Connor, Clark & Lunn Financial Group Ltd.",
+    "title": "Data Engineer, Private Markets",
+    "location": "Toronto, ON, Canada",
+    "link": "https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4562156009&gh_src=cclfg",
+    "status": "Saved",
+    "notes": "Posted December 22, 2026. Hybrid. 1–3 years, including internships or substantial projects. Build SQL and Python transformations and data models in Microsoft Fabric. CAD $120,000–$140,000."
+  },
+  {
+    "company": "CPP Investments",
+    "title": "Senior Engineer, Data Foundation",
+    "location": "Toronto, ON, Canada",
+    "link": "https://cppib.wd10.myworkdayjobs.com/cppinvestments/job/Toronto/Senior-Engineer--Data-Foundation_JR00987",
+    "status": "Saved",
+    "notes": "Posted December 22, 2026. 5+ years. Develop reusable data processing and orchestration tools for an investment data platform using AWS, Apache Spark and Python."
+  },
+  {
+    "company": "Virtusa",
+    "title": "Lead Software Engineer",
+    "location": "Toronto, ON, Canada",
+    "link": "https://ca.linkedin.com/jobs/view/lead-software-engineer-at-virtusa-4503554342",
+    "status": "Saved",
+    "notes": "Posted December 22, 2026. Lead Azure data engineering and Microsoft Fabric migration. Develop PySpark pipelines and streaming ingestion with Kafka, Event Hubs and change data capture."
+  },
+  {
+    "company": "BMO",
+    "title": "Data Engineer AWS",
+    "location": "Toronto, ON, Canada",
+    "link": "https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Data-Engineer-AWS_R260034840-1",
+    "status": "Saved",
+    "notes": "Posted December 22, 2026. 5–7 years. Analyze data and processes, document business requirements and assess technology performance for project teams. Requisition R260034840."
+  },
+  {
+    "company": "Epsilon Solutions Ltd.",
+    "title": "EDM Developer",
+    "location": "Toronto, ON, Canada",
+    "link": "https://ca.linkedin.com/jobs/view/edm-developer-at-epsilon-solutions-ltd-4505408819",
+    "status": "Saved",
+    "notes": "Posted December 22, 2026. 8+ years in software development. Integrate financial datasets from Bloomberg, Refinitiv and ICE into a security master using Markit EDM."
+  },
+  {
+    "company": "Cineplex",
+    "title": "Sr. Manager, Data Engineering",
+    "location": "Toronto, ON, Canada",
+    "link": "https://cineplex.wd3.myworkdayjobs.com/Cineplex/job/Toronto-Canada/Sr-Manager--Data-Engineering_JR-113770",
+    "status": "Saved",
+    "notes": "Posted December 22, 2026. 8+ years, including 3+ in leadership. Lead a team building cloud data pipelines, integrations and reusable data products for analytics and data science."
+  },
+  {
+    "company": "Unity Health Toronto",
+    "title": "Manager, GEMINI Data Operations & Analytic Services",
+    "location": "Toronto, ON, Canada",
+    "link": "https://css-ezjf9k52wb5ac52e-prd.tam.ca1.inforcloudsuite.com/hcm/CandidateSelfService/controller.servlet?JobReq=18496&context.dataarea=ezjf9k52wb5ac52e_prd_hcm&context.session.key.HROrganization=1&context.session.key.JobBoard=EXTERNAL",
+    "status": "Saved",
+    "notes": "Posted December 22, 2026. 5+ years leading technical or analytical initiatives. Manage healthcare ETL pipelines, data quality and research infrastructure using Python, R, SQL and PostgreSQL."
+  },
+  {
+    "company": "Randstad Canada",
+    "title": "Senior Data Analytical Specialist/Scientist",
+    "location": "Toronto, ON, Canada",
+    "link": "https://www.randstad.ca/jobs/senior-data-analytical-specialistscientist_toronto_47944478/",
+    "status": "Saved",
+    "notes": "Posted December 22, 2026. On-site. Develop analytical pipelines, ETL processes and data models for large relational and multidimensional datasets."
   },
   {
     "company": "Guidepoint",
@@ -22,6 +222,102 @@
     "link": "https://jobs.lever.co/ttecdigital/a32cb8d7-3e1e-418c-874d-1c443a304fbb",
     "status": "Saved",
     "notes": "Posted December 22, 2026. Remote. 5–8 years, including 3+ in client-facing consulting. Build marketing data pipelines and feature stores with SQL, BigQuery and Vertex AI. CAD $130,000–$160,000."
+  },
+  {
+    "company": "Momentum Financial Services Group",
+    "title": "Senior Data Engineer",
+    "location": "Toronto, ON, Canada",
+    "link": "https://job-boards.greenhouse.io/momentumfinancialservicesgroup/jobs/5515019008",
+    "status": "Saved",
+    "notes": "Posted December 21, 2026. Build batch and change data capture pipelines into Snowflake using AWS and advanced SQL. Support data migrations. Python and dbt experience is useful."
+  },
+  {
+    "company": "Pinnacle",
+    "title": "Senior Data Warehouse Developer",
+    "location": "Toronto, ON, Canada",
+    "link": "https://ca.linkedin.com/jobs/view/senior-data-warehouse-developer-at-pinnacle-4504029525",
+    "status": "Saved",
+    "notes": "Posted December 21, 2026. 6+ years. Migrate a SQL Server warehouse to Snowflake and develop Azure Data Lake ingestion, Azure Data Factory workflows and dbt models."
+  },
+  {
+    "company": "Cavallo Technologies Inc.",
+    "title": "Data Engineer",
+    "location": "Toronto, ON, Canada",
+    "link": "https://ca.linkedin.com/jobs/view/data-engineer-at-cavallo-technologies-inc-4504094708",
+    "status": "Saved",
+    "notes": "Posted December 21, 2026. Build distributed data pipelines and automated ETL workflows for enterprise clients. Modernize data platforms and implement data quality checks with a Databricks partner."
+  },
+  {
+    "company": "Hays",
+    "title": "Analytics Engineer (Microsoft Fabric / Power BI)",
+    "location": "Toronto, ON, Canada",
+    "link": "https://ca.linkedin.com/jobs/view/analytics-engineer-microsoft-fabric-power-bi-at-hays-4504881692",
+    "status": "Saved",
+    "notes": "Posted December 21, 2026. Four days on-site in downtown Toronto. Build analytics solutions with Fabric, Prefect, Azure Data Factory, Synapse and Power BI."
+  },
+  {
+    "company": "Hays",
+    "title": "Data Modeler",
+    "location": "Toronto, ON, Canada",
+    "link": "https://ca.linkedin.com/jobs/view/data-modeler-at-hays-4504826934",
+    "status": "Saved",
+    "notes": "Posted December 21, 2026. 5+ years. Design cloud data models, profile source data and map transformations using SQL and Azure Databricks."
+  },
+  {
+    "company": "Co-operators",
+    "title": "Senior Data Integration Specialist - Client Analytics",
+    "location": "Toronto, ON, Canada",
+    "link": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/609ec056-be55-474e-9859-a522bc040aca/OpportunityDetail?opportunityId=7440bb29-d5fb-4edc-86d7-03ace72be06e",
+    "status": "Saved",
+    "notes": "Posted December 21, 2026. Hybrid, two days on-site. 6–9 years. Build and troubleshoot analytics pipelines using Databricks, PySpark, Azure Synapse and T-SQL. Toronto is one of the listed locations."
+  },
+  {
+    "company": "Scotiabank",
+    "title": "Enterprise Data Management Developer",
+    "location": "Toronto, ON, Canada",
+    "link": "https://jobs.scotiabank.com/job/Toronto-Enterprise-Data-Management-Developer-ON-M5H-1A1/609167417/",
+    "status": "Saved",
+    "notes": "Posted December 21, 2026. 5+ years preferred. Integrate and process financial data using SQL Server, Informatica, DataStage and Microsoft BI tools. Requisition 282641."
+  },
+  {
+    "company": "Vision Talent Co.",
+    "title": "Analytics Role (Financial Services - SQL, Python, AWS Glue)",
+    "location": "Toronto, ON, Canada",
+    "link": "https://ca.linkedin.com/jobs/view/analytics-role-financial-services-sql-python-aws-glue-at-vision-talent-co-4504018769",
+    "status": "Saved",
+    "notes": "Posted December 21, 2026. Hybrid. 4+ years. Build financial data transformations using Python, PySpark and Spark SQL. Use AWS Glue for ETL, cataloguing and orchestration."
+  },
+  {
+    "company": "Kraft Heinz",
+    "title": "Senior Data Architect",
+    "location": "Toronto, ON, Canada",
+    "link": "https://ca.linkedin.com/jobs/view/senior-data-architect-at-kraft-heinz-4504049360",
+    "status": "Saved",
+    "notes": "Posted December 21, 2026. 5+ years. Profile source data with SQL, design warehouse models and guide implementation using Snowflake, dbt and Python."
+  },
+  {
+    "company": "Hopper",
+    "title": "Senior Machine Learning Engineer, Pricing & Customization",
+    "location": "Toronto, ON, Canada",
+    "link": "https://jobs.ashbyhq.com/hopper/01542fac-7e6c-4148-82b7-797bfd0e6e41",
+    "status": "Saved",
+    "notes": "Posted December 21, 2026. Remote, Toronto eligible. 7+ years. Maintain pricing data pipelines and ML workflows using Python, SQL and ETL. Scala is a plus."
+  },
+  {
+    "company": "Benevity",
+    "title": "Product Owner, Data Platform & Analytics",
+    "location": "Toronto, ON, Canada",
+    "link": "https://jobs.ashbyhq.com/benevity/87e70c98-f21f-4267-845e-169f07d442ea",
+    "status": "Saved",
+    "notes": "Posted December 21, 2026. Hybrid. Set integration requirements across CRM, ERP and SaaS data sources. Own the delivery and governance of operational and financial data products."
+  },
+  {
+    "company": "CIBC",
+    "title": "Business Systems Consultant",
+    "location": "Toronto, ON, Canada",
+    "link": "https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Business-Systems-Consultant_2625878",
+    "status": "Saved",
+    "notes": "Posted December 21, 2026. Hybrid, one to three days on-site. 2+ years. Analyze data, review code and support capital markets risk systems using Python, Databricks and SQL."
   },
   {
     "company": "Axion",
