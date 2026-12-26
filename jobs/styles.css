@@ -263,7 +263,6 @@ input:hover, select:hover { border-color: #a89c8d; }
 .company { font: 700 .9375rem/1.45 var(--display-font); }
 .job-location, .job-notes { color: var(--muted); }
 .job-applied-on { font-size: .875rem; font-variant-numeric: tabular-nums; }
-.date-estimate { display: block; color: var(--muted); font-size: .75rem; }
 .job-notes { white-space: pre-wrap; }
 .job-link a { font-weight: 500; text-underline-offset: 3px; }
 

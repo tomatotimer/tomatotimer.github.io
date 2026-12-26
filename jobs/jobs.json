@@ -14,7 +14,6 @@
     "link": "https://ca.linkedin.com/jobs/view/data-architect-%E2%80%93-treasury-at-iris-software-inc-4504989797",
     "status": "Applied",
     "appliedOn": "2026-12-26",
-    "appliedOnEstimated": true,
     "notes": "Posted December 24, 2026. Design data integrations and AWS architecture for a treasury client. Work with engineering, security and business teams on cloud and hybrid systems."
   },
   {
@@ -22,7 +21,8 @@
     "title": "Manager, Data Analytics & Strategy - Product & Partnership",
     "location": "Toronto, ON, Canada",
     "link": "https://moneris.wd3.myworkdayjobs.com/Moneris/job/Toronto/Manager--Data-Analytics---Strategy---Product---Partnership_JR106167",
-    "status": "Saved",
+    "status": "Applied",
+    "appliedOn": "2026-12-26",
     "notes": "Posted December 24, 2026. 5+ years in analytics and 2–3 years leading teams. Automate reporting and combine product data using SQL Server, Snowflake, dbt and Power BI."
   },
   {
@@ -32,7 +32,6 @@
     "link": "https://careers.loblaw.ca/en/senior-data-engineer/job/R2000738040",
     "status": "Applied",
     "appliedOn": "2026-12-26",
-    "appliedOnEstimated": true,
     "notes": "Posted December 23, 2026. 5+ years. Design and run cloud data pipelines for retail advertising with Python, Scala, Dataproc, dbt and Airflow on Google Cloud."
   },
   {
@@ -40,7 +39,8 @@
     "title": "Data Engineer (Application Developer) - Digital Health Platform",
     "location": "Toronto, ON, Canada",
     "link": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000168768169-data-engineer-application-developer-digital-health-platform",
-    "status": "Saved",
+    "status": "Applied",
+    "appliedOn": "2026-12-26",
     "notes": "Posted December 23, 2026. 2+ years. Extract and validate healthcare research datasets using Python, SQL and MongoDB at Toronto General Hospital. The application page lists January 2027 in its metadata and January 2026 in the description. Confirm the deadline with UHN."
   },
   {
@@ -194,7 +194,6 @@
     "link": "https://ca.linkedin.com/jobs/view/senior-data-warehouse-developer-at-pinnacle-4504029525",
     "status": "Applied",
     "appliedOn": "2026-12-26",
-    "appliedOnEstimated": true,
     "notes": "Posted December 21, 2026. 6+ years. Migrate a SQL Server warehouse to Snowflake and develop Azure Data Lake ingestion, Azure Data Factory workflows and dbt models."
   },
   {
@@ -212,7 +211,6 @@
     "link": "https://ca.linkedin.com/jobs/view/analytics-engineer-microsoft-fabric-power-bi-at-hays-4504881692",
     "status": "Applied",
     "appliedOn": "2026-12-26",
-    "appliedOnEstimated": true,
     "notes": "Posted December 21, 2026. Four days on-site in downtown Toronto. Build analytics solutions with Fabric, Prefect, Azure Data Factory, Synapse and Power BI."
   },
   {
@@ -222,7 +220,6 @@
     "link": "https://ca.linkedin.com/jobs/view/data-modeler-at-hays-4504826934",
     "status": "Applied",
     "appliedOn": "2026-12-26",
-    "appliedOnEstimated": true,
     "notes": "Posted December 21, 2026. 5+ years. Design cloud data models, profile source data and map transformations using SQL and Azure Databricks."
   },
   {
@@ -248,7 +245,6 @@
     "link": "https://ca.linkedin.com/jobs/view/analytics-role-financial-services-sql-python-aws-glue-at-vision-talent-co-4504018769",
     "status": "Applied",
     "appliedOn": "2026-12-26",
-    "appliedOnEstimated": true,
     "notes": "Posted December 21, 2026. Hybrid. 4+ years. Build financial data transformations using Python, PySpark and Spark SQL. Use AWS Glue for ETL, cataloguing and orchestration."
   },
   {
@@ -258,7 +254,6 @@
     "link": "https://ca.linkedin.com/jobs/view/senior-data-architect-at-kraft-heinz-4504049360",
     "status": "Applied",
     "appliedOn": "2026-12-26",
-    "appliedOnEstimated": true,
     "notes": "Posted December 21, 2026. 5+ years. Profile source data with SQL, design warehouse models and guide implementation using Snowflake, dbt and Python."
   },
   {
@@ -268,7 +263,6 @@
     "link": "https://jobs.ashbyhq.com/hopper/01542fac-7e6c-4148-82b7-797bfd0e6e41",
     "status": "Applied",
     "appliedOn": "2026-12-26",
-    "appliedOnEstimated": true,
     "notes": "Posted December 21, 2026. Remote, Toronto eligible. 7+ years. Maintain pricing data pipelines and ML workflows using Python, SQL and ETL. Scala is a plus."
   },
   {
@@ -278,7 +272,6 @@
     "link": "https://jobs.ashbyhq.com/benevity/87e70c98-f21f-4267-845e-169f07d442ea",
     "status": "Applied",
     "appliedOn": "2026-12-25",
-    "appliedOnEstimated": true,
     "notes": "Posted December 21, 2026. Hybrid. Set integration requirements across CRM, ERP and SaaS data sources. Own the delivery and governance of operational and financial data products."
   },
   {
@@ -296,7 +289,6 @@
     "link": "https://jobs.ashbyhq.com/axion/0deab51e-d082-4220-a9b7-f7496f2984bb",
     "status": "Applied",
     "appliedOn": "2026-12-25",
-    "appliedOnEstimated": true,
     "notes": "Posted December 21, 2026. Work directly with manufacturing customers to design and deploy data integrations, APIs and AI workflows. Python and SQL are useful. Toronto is one of four listed locations."
   },
   {
@@ -306,7 +298,6 @@
     "link": "https://jobs.scotiabank.com/job/Toronto-Cloud-Data-Engineer-ON-M5H-1A1/609168217/",
     "status": "Applied",
     "appliedOn": "2026-12-25",
-    "appliedOnEstimated": true,
     "notes": "Posted December 21, 2026. Build asset management data pipelines with Python, SQL and Databricks or Google Cloud. Airflow or similar orchestration experience requested. Requisition 282642."
   },
   {
@@ -316,7 +307,6 @@
     "link": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/Senior-Data-Engineer_R-0000195020",
     "status": "Applied",
     "appliedOn": "2026-12-25",
-    "appliedOnEstimated": true,
     "notes": "Posted December 15, 2026. 5+ years. Build Snowflake pipelines with dbt, Python and SQL. Orchestration options include Airflow, Dagster and CAWA."
   },
   {
@@ -326,7 +316,6 @@
     "link": "https://jobs.lever.co/shyftlabs/212be621-c703-464e-a7dc-58111f6d02a5",
     "status": "Applied",
     "appliedOn": "2026-12-25",
-    "appliedOnEstimated": true,
     "notes": "Posted December 15, 2026. Hybrid, 2–4 years. Python, SQL and Spark required. Airflow and Databricks preferred. CAD $120,000–$140,000."
   },
   {
@@ -336,7 +325,6 @@
     "link": "https://ci.wd3.myworkdayjobs.com/CI_FINANCIAL_EXTERNAL_CAREER-SITE/job/Toronto-ON/Data-Operations-Engineer_JR6800",
     "status": "Applied",
     "appliedOn": "2026-12-25",
-    "appliedOnEstimated": true,
     "notes": "Posted December 14, 2026. 3+ years. Snowflake, Airflow, CI/CD, Python and SQL. Four days a week in the office. CAD $69,500–$119,500."
   },
   {
@@ -346,7 +334,6 @@
     "link": "https://job-boards.greenhouse.io/capco/jobs/8447673",
     "status": "Applied",
     "appliedOn": "2026-12-25",
-    "appliedOnEstimated": true,
     "notes": "Posted December 14, 2026. 6+ years. Python and SQL, with exposure to platforms such as Databricks or Snowflake. CAD $118,000–$152,000."
   },
   {
@@ -356,7 +343,6 @@
     "link": "https://careers-page.com/glint-tech-solutions-llc/job/V6YRW858",
     "status": "Applied",
     "appliedOn": "2026-12-25",
-    "appliedOnEstimated": true,
     "notes": "Posted December 11, 2026. Python, PySpark and Databricks required. Airflow and AWS Glue preferred. Work with Parquet and Iceberg."
   },
   {
@@ -366,7 +352,6 @@
     "link": "https://job-boards.greenhouse.io/robinhood/jobs/8220759",
     "status": "Applied",
     "appliedOn": "2026-12-25",
-    "appliedOnEstimated": true,
     "notes": "Posted December 11, 2026. The role requires at least three days per week in the Toronto office."
   }
 ]

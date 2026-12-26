@@ -62,7 +62,6 @@
         link,
         status: row.status?.trim() || "Saved",
         appliedOn: row.appliedOn?.trim() ?? "",
-        appliedOnEstimated: row.appliedOnEstimated === true,
         notes: row.notes?.trim() ?? "",
       };
     });
@@ -92,11 +91,6 @@
       const date = element("time", null, job.appliedOn);
       date.dateTime = job.appliedOn;
       appliedOn.append(date);
-      if (job.appliedOnEstimated) {
-        const estimate = element("span", "date-estimate", "Estimated");
-        estimate.title = "Based on when the job was marked Applied in the tracker";
-        appliedOn.append(estimate);
-      }
     }
 
     const notes = element("td", "job-notes", job.notes || "—");
@@ -120,8 +114,7 @@
     const narrowed = filter.value !== "all" || Boolean(search.value.trim());
     const shown = jobs.filter((job) => {
       if (filter.value !== "all" && job.status !== filter.value) return false;
-      const { appliedOnEstimated, ...fields } = job;
-      const text = Object.values(fields).join(" ").toLowerCase();
+      const text = Object.values(job).join(" ").toLowerCase();
       return words.every((word) => text.includes(word));
     });
 
