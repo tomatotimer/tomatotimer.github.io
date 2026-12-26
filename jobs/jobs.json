@@ -1,5 +1,45 @@
 [
   {
+    "company": "Tata Consultancy Services",
+    "title": "Sr. Solution Architect Data & Analytics, BFSI",
+    "location": "Toronto, ON, Canada",
+    "link": "https://ca.linkedin.com/jobs/view/sr-solution-architect-data-analytics-bfsi-at-tata-consultancy-services-4504909517",
+    "status": "Saved",
+    "notes": "Posted December 23, 2026. 10+ years. Lead client workshops and design Snowflake and Databricks solutions for banking and insurance clients."
+  },
+  {
+    "company": "Guidepoint",
+    "title": "Senior Data/ML Engineer",
+    "location": "Toronto, ON, Canada",
+    "link": "https://job-boards.greenhouse.io/guidepoint/jobs/8993381002",
+    "status": "Saved",
+    "notes": "Posted December 22, 2026. Hybrid. 6+ years, including 3+ with Databricks and Spark. Build ML pipelines using PySpark, Spark SQL and Delta Lake. CAD $140,000–$190,000."
+  },
+  {
+    "company": "TTEC Digital",
+    "title": "Senior Data Scientist, Marketing Analytics",
+    "location": "Toronto, ON, Canada",
+    "link": "https://jobs.lever.co/ttecdigital/a32cb8d7-3e1e-418c-874d-1c443a304fbb",
+    "status": "Saved",
+    "notes": "Posted December 22, 2026. Remote. 5–8 years, including 3+ in client-facing consulting. Build marketing data pipelines and feature stores with SQL, BigQuery and Vertex AI. CAD $130,000–$160,000."
+  },
+  {
+    "company": "Axion",
+    "title": "Forward Deployed Engineer",
+    "location": "Toronto, ON, Canada",
+    "link": "https://jobs.ashbyhq.com/axion/0deab51e-d082-4220-a9b7-f7496f2984bb",
+    "status": "Saved",
+    "notes": "Posted December 21, 2026. Work directly with manufacturing customers to design and deploy data integrations, APIs and AI workflows. Python and SQL are useful. Toronto is one of four listed locations."
+  },
+  {
+    "company": "Scotiabank",
+    "title": "Cloud Data Engineer",
+    "location": "Toronto, ON, Canada",
+    "link": "https://jobs.scotiabank.com/job/Toronto-Cloud-Data-Engineer-ON-M5H-1A1/609168217/",
+    "status": "Saved",
+    "notes": "Posted December 21, 2026. Build asset management data pipelines with Python, SQL and Databricks or Google Cloud. Airflow or similar orchestration experience requested. Requisition 282642."
+  },
+  {
     "company": "RBC",
     "title": "Senior Data Engineer",
     "location": "Toronto, ON, Canada",
