@@ -233,13 +233,14 @@ input:hover, select:hover { border-color: #a89c8d; }
 
 .table-scroll { overflow-x: auto; border-radius: 0 0 14px 14px; }
 .table-scroll:focus-visible { outline-offset: -2px; }
-#job-table { width: 100%; min-width: 790px; border-collapse: collapse; table-layout: fixed; font-size: .9375rem; }
+#job-table { width: 100%; min-width: 960px; border-collapse: collapse; table-layout: fixed; font-size: .9375rem; }
 .company-column { width: 13%; }
-.title-column { width: 24%; }
-.location-column { width: 15%; }
-.link-column { width: 12%; }
-.status-column { width: 13%; }
-.notes-column { width: 23%; }
+.title-column { width: 21%; }
+.location-column { width: 12%; }
+.link-column { width: 10%; }
+.status-column { width: 12%; }
+.applied-on-column { width: 11%; }
+.notes-column { width: 21%; }
 
 #job-table th, #job-table td { padding: 13px 12px; text-align: start; }
 #job-table th:first-child, #job-table td:first-child { padding-left: 22px; }
@@ -261,6 +262,8 @@ input:hover, select:hover { border-color: #a89c8d; }
 #job-table tbody tr:hover { background: #faf7f1; }
 .company { font: 700 .9375rem/1.45 var(--display-font); }
 .job-location, .job-notes { color: var(--muted); }
+.job-applied-on { font-size: .875rem; font-variant-numeric: tabular-nums; }
+.date-estimate { display: block; color: var(--muted); font-size: .75rem; }
 .job-notes { white-space: pre-wrap; }
 .job-link a { font-weight: 500; text-underline-offset: 3px; }
 

@@ -46,7 +46,7 @@
         throw new Error(label + " needs a company name and job title.");
       }
 
-      for (const key of ["location", "link", "status", "notes"]) {
+      for (const key of ["location", "link", "status", "appliedOn", "notes"]) {
         if (row[key] != null && typeof row[key] !== "string") {
           throw new Error(label + " needs text for " + key + ".");
         }
@@ -61,6 +61,8 @@
         location: row.location?.trim() ?? "",
         link,
         status: row.status?.trim() || "Saved",
+        appliedOn: row.appliedOn?.trim() ?? "",
+        appliedOnEstimated: row.appliedOnEstimated === true,
         notes: row.notes?.trim() ?? "",
       };
     });
@@ -85,8 +87,20 @@
     const status = element("td");
     status.append(element("span", "status-badge status-" + job.status.toLowerCase().replace(/[^a-z]+/g, "-"), job.status));
 
+    const appliedOn = element("td", "job-applied-on", job.appliedOn ? undefined : "—");
+    if (job.appliedOn) {
+      const date = element("time", null, job.appliedOn);
+      date.dateTime = job.appliedOn;
+      appliedOn.append(date);
+      if (job.appliedOnEstimated) {
+        const estimate = element("span", "date-estimate", "Estimated");
+        estimate.title = "Based on when the job was marked Applied in the tracker";
+        appliedOn.append(estimate);
+      }
+    }
+
     const notes = element("td", "job-notes", job.notes || "—");
-    row.append(company, title, location, jobLink, status, notes);
+    row.append(company, title, location, jobLink, status, appliedOn, notes);
     return row;
   }
 
@@ -106,7 +120,8 @@
     const narrowed = filter.value !== "all" || Boolean(search.value.trim());
     const shown = jobs.filter((job) => {
       if (filter.value !== "all" && job.status !== filter.value) return false;
-      const text = Object.values(job).join(" ").toLowerCase();
+      const { appliedOnEstimated, ...fields } = job;
+      const text = Object.values(fields).join(" ").toLowerCase();
       return words.every((word) => text.includes(word));
     });
 
