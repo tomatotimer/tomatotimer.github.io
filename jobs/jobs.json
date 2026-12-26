@@ -1,21 +1,5 @@
 [
   {
-    "company": "Myticas Consulting",
-    "title": "Senior Data Engineer Azure Data Factory Developer (35968)",
-    "location": "Toronto, ON, Canada",
-    "link": "https://ca.linkedin.com/jobs/view/senior-data-engineer-azure-data-factory-developer-35968-at-myticas-consulting-4505229155",
-    "status": "Saved",
-    "notes": "Posted December 24, 2026. One posting covers two roles. Build data processing workflows with Databricks and Spark or develop integration pipelines with Azure Data Factory."
-  },
-  {
-    "company": "Myticas Consulting",
-    "title": "Data Architect, Enterprise Data Program (36382)",
-    "location": "Toronto, ON, Canada",
-    "link": "https://ca.linkedin.com/jobs/view/data-architect-enterprise-data-program-36382-at-myticas-consulting-4505216666",
-    "status": "Saved",
-    "notes": "Posted December 24, 2026. Contract. Design enterprise data models, lineage and quality controls. Work on ETL pipelines and SQL integrations. Azure experience preferred."
-  },
-  {
     "company": "Ontario Securities Commission",
     "title": "Senior Enterprise Data and AI Architect",
     "location": "Toronto, ON, Canada",
@@ -32,22 +16,6 @@
     "notes": "Posted December 24, 2026. Design data integrations and AWS architecture for a treasury client. Work with engineering, security and business teams on cloud and hybrid systems."
   },
   {
-    "company": "Myticas Consulting",
-    "title": "Technical Consultant II (35731)",
-    "location": "Toronto, ON, Canada",
-    "link": "https://ca.linkedin.com/jobs/view/technical-consultant-ii-35731-at-myticas-consulting-4505221388",
-    "status": "Saved",
-    "notes": "Posted December 24, 2026. Implement banking software integrations using REST APIs, data mappings, file transformations and SQL. Investigate data quality issues."
-  },
-  {
-    "company": "Myticas Consulting",
-    "title": "Project Lead, Enterprise Data Program (36381)",
-    "location": "Toronto, ON, Canada",
-    "link": "https://ca.linkedin.com/jobs/view/project-lead-enterprise-data-program-36381-at-myticas-consulting-4505212769",
-    "status": "Saved",
-    "notes": "Posted December 24, 2026. Lead an enterprise data program covering architecture, integration, warehousing and analytics. Azure, Fabric, Power BI or SQL Server experience is useful."
-  },
-  {
     "company": "Moneris",
     "title": "Manager, Data Analytics & Strategy - Product & Partnership",
     "location": "Toronto, ON, Canada",
@@ -62,22 +30,6 @@
     "link": "https://careers.loblaw.ca/en/senior-data-engineer/job/R2000738040",
     "status": "Saved",
     "notes": "Posted December 23, 2026. 5+ years. Design and run cloud data pipelines for retail advertising with Python, Scala, Dataproc, dbt and Airflow on Google Cloud."
-  },
-  {
-    "company": "Cognizant",
-    "title": "Data Engineer",
-    "location": "Toronto, ON, Canada",
-    "link": "https://careers.cognizant.com/us-en/jobs/00071494811/data-engineer/",
-    "status": "Saved",
-    "notes": "Posted December 23, 2026. Hybrid, three days on-site. Integrate enterprise and mainframe data using Informatica PowerCenter, IDMC and PowerExchange for change data capture."
-  },
-  {
-    "company": "Wipro",
-    "title": "Data Engineer",
-    "location": "Toronto, ON, Canada",
-    "link": "https://careers.wipro.com/job/Toronto-Data-Engineer-CAN-M5X-1E3/229678-en_US/",
-    "status": "Saved",
-    "notes": "Posted December 23, 2026. 3–5 years. Databricks data engineering experience required. CAD $57,000–$90,000."
   },
   {
     "company": "University Health Network",
@@ -308,7 +260,7 @@
     "title": "Product Owner, Data Platform & Analytics",
     "location": "Toronto, ON, Canada",
     "link": "https://jobs.ashbyhq.com/benevity/87e70c98-f21f-4267-845e-169f07d442ea",
-    "status": "Saved",
+    "status": "Applied",
     "notes": "Posted December 21, 2026. Hybrid. Set integration requirements across CRM, ERP and SaaS data sources. Own the delivery and governance of operational and financial data products."
   },
   {
@@ -316,7 +268,7 @@
     "title": "Business Systems Consultant",
     "location": "Toronto, ON, Canada",
     "link": "https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Business-Systems-Consultant_2625878",
-    "status": "Saved",
+    "status": "Not Interested",
     "notes": "Posted December 21, 2026. Hybrid, one to three days on-site. 2+ years. Analyze data, review code and support capital markets risk systems using Python, Databricks and SQL."
   },
   {
@@ -324,7 +276,7 @@
     "title": "Forward Deployed Engineer",
     "location": "Toronto, ON, Canada",
     "link": "https://jobs.ashbyhq.com/axion/0deab51e-d082-4220-a9b7-f7496f2984bb",
-    "status": "Saved",
+    "status": "Applied",
     "notes": "Posted December 21, 2026. Work directly with manufacturing customers to design and deploy data integrations, APIs and AI workflows. Python and SQL are useful. Toronto is one of four listed locations."
   },
   {
@@ -332,7 +284,7 @@
     "title": "Cloud Data Engineer",
     "location": "Toronto, ON, Canada",
     "link": "https://jobs.scotiabank.com/job/Toronto-Cloud-Data-Engineer-ON-M5H-1A1/609168217/",
-    "status": "Saved",
+    "status": "Applied",
     "notes": "Posted December 21, 2026. Build asset management data pipelines with Python, SQL and Databricks or Google Cloud. Airflow or similar orchestration experience requested. Requisition 282642."
   },
   {
