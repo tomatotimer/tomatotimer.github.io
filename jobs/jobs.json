@@ -1,5 +1,53 @@
 [
   {
+    "company": "Range Group",
+    "title": "Senior BI Developer – Executive Analytics & Fabric Platform",
+    "location": "Toronto, ON, Canada",
+    "link": "https://job-boards.greenhouse.io/rangegroupinternal/jobs/5334426007",
+    "status": "Saved",
+    "notes": "Posted December 22, 2026. Migrate SQL Server and Power BI datasets to Microsoft Fabric. Build executive dashboards and forecasting models."
+  },
+  {
+    "company": "Questrade",
+    "title": "Finance Data Analytics Manager",
+    "location": "Toronto, ON, Canada",
+    "link": "https://job-boards.greenhouse.io/questrade/jobs/4557514009",
+    "status": "Saved",
+    "notes": "Posted December 21, 2026. Hybrid, at least three days in the office. 7+ years. Develop financial models and trace Power BI measures to Databricks source tables. CAD $85,000–$108,000."
+  },
+  {
+    "company": "Lantern",
+    "title": "Senior Consultant, Data Engineering & Governance (Microsoft Fabric & Purview)",
+    "location": "Toronto, ON, Canada",
+    "link": "https://job-boards.greenhouse.io/lanternstudiosinc/jobs/5505964008",
+    "status": "Saved",
+    "notes": "Posted December 10, 2026. 5+ years. Build lakehouses and data pipelines with Microsoft Fabric and Azure Databricks. Advise clients on governance with Purview and OneLake. The GTA is one of the listed locations."
+  },
+  {
+    "company": "Nasdaq",
+    "title": "Lead Data Engineer",
+    "location": "Toronto, ON, Canada",
+    "link": "https://job-boards.greenhouse.io/nasdaq/jobs/4536544009",
+    "status": "Saved",
+    "notes": "Posted December 7, 2026. 10+ years in software or data engineering. Design and scale data infrastructure for a data marketplace. CAD $108,000–$189,000."
+  },
+  {
+    "company": "Questrade",
+    "title": "Principal Data Platform Engineer",
+    "location": "Toronto, ON, Canada",
+    "link": "https://job-boards.greenhouse.io/questrade/jobs/4529584009",
+    "status": "Saved",
+    "notes": "Posted December 2, 2026. Hybrid, at least three days in the office. Build a self-service data platform using GCP, BigQuery and Databricks. Toronto is one of the listed locations."
+  },
+  {
+    "company": "Clutch Technologies Inc.",
+    "title": "Senior Data Engineer",
+    "location": "Toronto, ON, Canada",
+    "link": "https://job-boards.greenhouse.io/clutch/jobs/6254110004",
+    "status": "Saved",
+    "notes": "Posted November 10, 2026. Hybrid, three days a week in downtown Toronto. 5+ years. Build data pipelines with Snowflake, dbt, Airflow, Python and AWS. Salary $160,000–$200,000."
+  },
+  {
     "company": "Ontario Securities Commission",
     "title": "Senior Enterprise Data and AI Architect",
     "location": "Toronto, ON, Canada",
@@ -181,14 +229,6 @@
     "notes": "Posted December 22, 2026. Remote. 5–8 years, including 3+ in client-facing consulting. Build marketing data pipelines and feature stores with SQL, BigQuery and Vertex AI. CAD $130,000–$160,000."
   },
   {
-    "company": "Range Group",
-    "title": "Senior BI Developer – Executive Analytics & Fabric Platform",
-    "location": "Toronto, ON, Canada",
-    "link": "https://job-boards.greenhouse.io/rangegroupinternal/jobs/5334426007",
-    "status": "Saved",
-    "notes": "Posted December 22, 2026. Migrate SQL Server and Power BI datasets to Microsoft Fabric. Build executive dashboards and forecasting models."
-  },
-  {
     "company": "Momentum Financial Services Group",
     "title": "Senior Data Engineer",
     "location": "Toronto, ON, Canada",
@@ -311,14 +351,6 @@
     "notes": "Posted December 21, 2026. Build asset management data pipelines with Python, SQL and Databricks or Google Cloud. Airflow or similar orchestration experience requested. Requisition 282642."
   },
   {
-    "company": "Questrade",
-    "title": "Finance Data Analytics Manager",
-    "location": "Toronto, ON, Canada",
-    "link": "https://job-boards.greenhouse.io/questrade/jobs/4557514009",
-    "status": "Saved",
-    "notes": "Posted December 21, 2026. Hybrid, at least three days in the office. 7+ years. Develop financial models and trace Power BI measures to Databricks source tables. CAD $85,000–$108,000."
-  },
-  {
     "company": "RBC",
     "title": "Senior Data Engineer",
     "location": "Toronto, ON, Canada",
@@ -371,37 +403,5 @@
     "status": "Applied",
     "appliedOn": "2026-12-25",
     "notes": "Posted December 11, 2026. The role requires at least three days per week in the Toronto office."
-  },
-  {
-    "company": "Lantern",
-    "title": "Senior Consultant, Data Engineering & Governance (Microsoft Fabric & Purview)",
-    "location": "Toronto, ON, Canada",
-    "link": "https://job-boards.greenhouse.io/lanternstudiosinc/jobs/5505964008",
-    "status": "Saved",
-    "notes": "Posted December 10, 2026. 5+ years. Build lakehouses and data pipelines with Microsoft Fabric and Azure Databricks. Advise clients on governance with Purview and OneLake. The GTA is one of the listed locations."
-  },
-  {
-    "company": "Nasdaq",
-    "title": "Lead Data Engineer",
-    "location": "Toronto, ON, Canada",
-    "link": "https://job-boards.greenhouse.io/nasdaq/jobs/4536544009",
-    "status": "Saved",
-    "notes": "Posted December 7, 2026. 10+ years in software or data engineering. Design and scale data infrastructure for a data marketplace. CAD $108,000–$189,000."
-  },
-  {
-    "company": "Questrade",
-    "title": "Principal Data Platform Engineer",
-    "location": "Toronto, ON, Canada",
-    "link": "https://job-boards.greenhouse.io/questrade/jobs/4529584009",
-    "status": "Saved",
-    "notes": "Posted December 2, 2026. Hybrid, at least three days in the office. Build a self-service data platform using GCP, BigQuery and Databricks. Toronto is one of the listed locations."
-  },
-  {
-    "company": "Clutch Technologies Inc.",
-    "title": "Senior Data Engineer",
-    "location": "Toronto, ON, Canada",
-    "link": "https://job-boards.greenhouse.io/clutch/jobs/6254110004",
-    "status": "Saved",
-    "notes": "Posted November 10, 2026. Hybrid, three days a week in downtown Toronto. 5+ years. Build data pipelines with Snowflake, dbt, Airflow, Python and AWS. Salary $160,000–$200,000."
   }
 ]
