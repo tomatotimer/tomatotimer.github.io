@@ -144,7 +144,8 @@
     "title": "Senior AWS Data Engineer",
     "location": "Toronto, ON, Canada",
     "link": "https://ca.linkedin.com/jobs/view/senior-aws-data-engineer-at-pacer-group-4503197560",
-    "status": "Saved",
+    "status": "Applied",
+    "appliedOn": "2026-12-28",
     "notes": "Posted December 22, 2026. Hybrid, two days on-site. Build PySpark pipelines on AWS with EMR, Glue, Airflow and Iceberg or Hudi. CAD $60–$65 per hour."
   },
   {
@@ -152,7 +153,8 @@
     "title": "Azure Data Engineer",
     "location": "Toronto, ON, Canada",
     "link": "https://ca.linkedin.com/jobs/view/azure-data-engineer-at-pacer-group-4503506285",
-    "status": "Saved",
+    "status": "Applied",
+    "appliedOn": "2026-12-28",
     "notes": "Posted December 22, 2026. Hybrid, three days on-site. 7+ years, including 5+ on Azure. Develop pipelines using Databricks, PySpark, Data Factory, Azure Data Lake Storage and SQL."
   },
   {
